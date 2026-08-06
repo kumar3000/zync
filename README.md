@@ -10,3 +10,6 @@ Stay in sync with your partner, and strive to better eachother through...
 * Track eachother's running
 * Menstrual cycle tracker
 * Mood tracker
+
+## Potential Additions
+* Food tracking
