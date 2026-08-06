@@ -8,3 +8,5 @@ Stay in sync with your partner, and strive to better eachother through...
 * Missed activity = punishment
 * Nudge partner to do something
 * Track eachother's running
+* Menstrual cycle tracker
+* Mood tracker
