@@ -33,7 +33,7 @@ function AuthGate({ children }: { children: React.ReactNode }) {
     }
 
     if (profile && !profile.onboarding_complete) {
-      const onOnboarding = segments.includes('onboarding');
+      const onOnboarding = segments[0] === '(auth)' && segments[1] === 'onboarding';
       if (!onOnboarding) router.replace('/(auth)/onboarding');
       return;
     }

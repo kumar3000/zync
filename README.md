@@ -8,7 +8,7 @@ Stay in sync with your circle — prove activities happened, and share the healt
 
 ## Stack
 
-- **Client:** Expo SDK 57 + TypeScript + Expo Router + React Native Paper
+- **Client:** Expo SDK 54 + TypeScript + Expo Router + React Native Paper
 - **Backend:** Supabase (Auth, Postgres + RLS, Storage, Realtime, Edge Functions)
 - **Push:** Expo Push API (via Edge Function `send-push`)
 
@@ -59,7 +59,7 @@ Service-role key is used **only inside** Edge Functions (Supabase runtime). It m
 
 ```bash
 npm install
-npx expo start
+npx expo start -c
 ```
 
 Without `.env` credentials the app routes to the setup screen.
@@ -68,7 +68,7 @@ Without `.env` credentials the app routes to the setup screen.
 
 | Script | Purpose |
 |--------|---------|
-| `npm start` | Expo dev server |
+| `npm start` | Expo dev server (`expo start -c`) |
 | `npm run ios` / `android` | Platform targets |
 | `npm run lint` | `tsc --noEmit` |
 
