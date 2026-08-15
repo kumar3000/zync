@@ -1,0 +1,23 @@
+# Zync Supabase local config (optional). Use hosted project for most development.
+project_id = "zync"
+
+[api]
+enabled = true
+port = 54321
+
+[db]
+port = 54322
+major_version = 15
+
+[studio]
+enabled = true
+port = 54323
+
+[auth]
+enabled = true
+site_url = "zync://"
+additional_redirect_urls = ["zync://", "exp://"]
+
+[auth.email]
+enable_signup = true
+enable_confirmations = false
